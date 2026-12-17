@@ -64,6 +64,7 @@ section {
   width:95%;
   margin-left: auto;
   margin-right: auto;
+  margin-bottom: 20px;
 }
 
 h2 {
@@ -82,6 +83,78 @@ img {
   border-radius: 10px;
 }
 
+/* Lists Styling */
+ul {
+  margin-left: 30px;
+}
+
+li{
+  margin-bottom: 10px;
+}
+
+/* Article Styling */
+article {
+  background-color: white;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Table Styling */
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: var(--navy-blue);
+  color: white;
+}
+
+/* Overflow Styling */
+.overflow-box {
+  width:300px;
+  height: 120px;
+  background-color: white;
+  border-radius: 10px;
+  /* overflow: hidden; */
+  /* overflow: visible; */
+  /* overflow: scroll; */
+  overflow: auto;
+}
+
+/* Displsy Styling */
+.block-example {
+  background-color: lightblue;
+  margin-bottom: 10px;
+  width:70%;
+  padding: 20px;
+}
+
+.inline-example {
+  background-color: pink;
+  display: block;
+  width:70%;
+}
+
+.inline-block-example {
+  
+  background-color: lightgreen;
+  /* width: 20px; */
+  padding: 15px;
+  margin-top: 10px;
+  display: inline-block;
+  border: 1px solid black;
+  width: 200px;
+}
+
 /* Footer Styling */
 footer {
   background-color: var(--navy-blue);
@@ -89,4 +162,8 @@ footer {
   text-align: center;
   padding: 20px;
   font-size: 20px;
+}
+
+.text-red {
+  color:red
 }

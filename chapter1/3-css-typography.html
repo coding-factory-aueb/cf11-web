@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CSS Typography</title>
   <link rel="stylesheet" href="./css/3-css-typography.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
   <!-- <div class="header"> -->
    <header>
-    <h1 class="title">Μαθήματα HTML & CSS</h1>
+    <h1 class="title">
+      <i class="fa-solid fa-house text-red"></i>
+      Μαθήματα HTML & CSS
+    </h1>
 
     <p class="subtitle">
       Basic CSS examples
@@ -22,30 +26,76 @@
     <a href="">Contact</a>
   </nav>   
   <main>
-   <section>
-    <h2>Introduction to HTML & CSS</h2>
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, quo accusantium reprehenderit at ea doloribus illum quaerat soluta magnam velit qui doloremque repellat quidem, nobis sapiente ab non corporis hic!
-    </p>
-    <img src="https://picsum.photos/700/400" alt="picsum photos">
-  </section>
+    <section>
+      <h2>Introduction to HTML & CSS</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, quo accusantium reprehenderit at ea doloribus illum quaerat soluta magnam velit qui doloremque repellat quidem, nobis sapiente ab non corporis hic!
+      </p>
+      <img src="https://picsum.photos/700/400" alt="picsum photos">
+    </section>
 
-  <section>
-    <h2>List Example</h2>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-    </ul>
+    <section>
+      <h2>List Example</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
 
-    <article>
-      <h2>Box Model</h2>
-      <div class="box">
-        Box model with margin and padding
+      <article>
+        <h2>Box Model</h2>
+        <div class="box">
+          Box model with margin and padding
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Table Example</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Lesson</th>
+            <th>Hours</th>
+            <th>Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>10</td>
+            <td>Level 1</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>15</td>
+            <td>Level 2</td>
+          </tr>
+          <tr>
+            <td>Javascript</td>
+            <td>20</td>
+            <td>Level 3</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Overflow Example</h2>
+
+      <div class="overflow-box">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Mollitia adipisci officiis consequuntur esse sint, cum iusto! Ea, aperiam libero? Ratione, ipsam deserunt molestias praesentium consectetur repellat officiis illo odit neque?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Et magni atque doloremque at non, numquam eius voluptatem quis praesentium dolor, quos quibusdam nihil veritatis maiores ea molestiae temporibus quasi officia.
       </div>
-    </article>
-  </section>
+    </section>
 
+    <section>
+      <div class="block-example">Block Element</div>
+      <span class="inline-example">Inline element</span>
+      <span class="inline-example">Inline element</span>
+      <div class="inline-block-example">Inline Block Element</div>
+      <div class="inline-block-example">Inline Block Element</div>
+    </section>
   </main>
   <footer>
     CSS Examples 2026
