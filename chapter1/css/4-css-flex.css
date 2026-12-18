@@ -1,0 +1,173 @@
+/* RESET */
+* {
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Navbar */
+.fixed-nav {
+  position:sticky;
+  top:0px;
+  background-color: #1e3a5f;
+  text-align: center;
+  color: white;
+  padding: 20px 0px;
+  z-index:1000;
+}
+
+/* Header */
+header {
+  background-color: #dbeafe;
+  text-align: center;
+  padding: 30px 0px;
+  margin-bottom: 20px;
+}
+
+/* Section */
+
+section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: darkblue;
+}
+
+/* Float */
+.float-container {
+  border:2px solid gray;
+  padding: 20px;
+  background-color: red;
+}
+
+.float-left {
+  width:150px;
+  height: 20px;
+  background-color: lightblue;
+  float:left;
+}
+
+.float-right {
+  width:250px;
+  height: 20px;
+  background-color: lightgreen;
+  float:right
+}
+
+/* float image */
+.float-image {
+  width: 400px;
+  height: 300px;
+  border: 1px solid black;
+  background-color: rgb(178, 182, 118, 0.5);
+  padding: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.float-image > img {
+  width: 100px;
+  height: auto;  
+  float: left;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+
+.float-image > p {
+  margin-bottom: 10px;
+}
+
+/* FlexBox */
+
+.flex-container {
+  border: 1px solid black;
+  padding: 20px;
+  display: flex;
+  /* justify-content: start; */
+  /* justify-content: end; */
+  /* justify-content: space-between; */
+  /* justify-content: space-around; */
+  justify-content: space-evenly;
+  height: 300px;
+  /* align-items: start; */
+  /* align-items: end; */
+  align-items: center;
+  gap:15px;
+  flex-wrap: wrap;
+}
+
+.flex-item {
+  background-color: orange;
+  padding: 30px;
+  min-width: 120px;
+  text-align: center;
+  border: 1px solid black;
+}
+
+.grow {
+  flex-grow: 1;
+}
+
+.set-width {
+  width:950px;
+}
+
+/* Positioning */
+.relative-box {
+  position: relative;
+  width: 400px;
+  height:200px;
+  background-color: #ddd;
+  padding: 20px;
+}
+
+.absolute-box {
+  background-color: crimson;
+  color: white;
+  padding: 15px;
+  position: absolute;
+  right:20px;
+  bottom:20px;
+}
+
+/* Z-Index */
+.z-container {
+  height: 250px;
+  position: relative;
+}
+
+.box {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  color: white;
+  padding: 20px;
+}
+
+.red-box {
+  background-color: red;
+  top:20px;
+  left:20px;
+  z-index:2
+}
+
+.blue-box {
+  background-color: blue;
+  top:60px;
+  left:80px;
+  z-index:1
+}
