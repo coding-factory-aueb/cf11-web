@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+}
+
+nav {
+  background-color: darkblue;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border:1px solid white
+}
+
+nav a:hover {
+  color: orange;
+  border: 1px solid orange
+}
+
+header {
+  background-color: #dbeafe;
+  padding: 30px;
+  text-align: center;
+}
+
+main {
+  width: 90%;
+  margin: 20px auto;
+  /* background-color: aqua; */
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: darkblue;
+}
+
+/* Grid Styling */
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 20% 70% 10%;
+  grid-template-rows: 80px 200px 80px;
+  grid-template-areas:
+  "header header header"
+  "nav main sidebar"
+  "footer footer footer";
+  gap:10px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  /* justify-content: center; */
+  /* align-items: stretch; */
+}
+
+.grid-header {
+  background-color: #2563eb;
+  grid-area: header
+}
+
+.grid-navigation {
+  background-color: #60a5fa;
+  grid-area: nav;
+}
+
+.grid-main {
+  background-color: #93c5fd;
+  grid-area: main;
+}
+
+.grid-sidebar {
+  background-color: #bfbdfe;
+  grid-area:sidebar
+}
+
+.grid-footer {
+  background-color: #1d4ed8;
+  grid-area:footer
+}
